@@ -14,8 +14,8 @@
 const playlist = [
   {
     id:        'song1',
-    title:     'Where We Are',
-    artist:    'One Direction',
+    title:     'Wherever You Are',
+    artist:    'ONE OK ROCK',
     file:      'music/song1.mp3',
     cover:     'assets/music-cover/song1.jpeg',
     startTime: 0,       // seconds — where playback begins
